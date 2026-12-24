@@ -5,7 +5,7 @@ Fertige Pakete einiger meiner Programme für macOS, Linux und Windows. Der Quell
 | App | Was | Neueste Version |
 |---|---|---|
 | **Michi** 道 | Strecken für Laufen und Rad planen, Garmin-Export, Trainingsplan | [Releases](../../releases?q=michi) |
-| **Sora** 空 | Flugsimulator über die ganze Welt im Low-Poly-Stil, für Windows | [Beta](../../releases?q=sora) |
+| **Sora** 空 | Flugsimulator über die ganze Welt im Low-Poly-Stil, für Windows | [Releases](../../releases?q=sora) |
 
 ## Installieren
 
@@ -27,7 +27,9 @@ Michi fragt beim ersten Start, ob es nach neuen Versionen suchen soll. Wenn ja, 
 am Tag `michi/latest.json` aus diesem Repo, ohne Kennung. Installiert wird erst nach einem Klick und nur, wenn die
 Unterschrift zum Schlüssel passt, der in der App eingebaut ist (Tauri-Updater, minisign). Die Unterschrift ist an die
 Versionsnummer gebunden; eine ältere Version lässt sich nicht als neue ausgeben.
-Sora sucht noch nicht selbst nach neuen Versionen: einfach das neue Setup über das alte installieren.
+
+Sora macht es ab Version 0.10.0 genauso, mit `sora/latest.json` und einem eigenen Schlüssel. Wer noch Beta 1 hat, installiert die neue
+Version einmal von Hand darüber.
 
 ## Prüfen
 

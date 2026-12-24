@@ -1,0 +1,88 @@
+{
+  "version": "0.10.0",
+  "notes": "Große Karte, Vollautomatik und Updates mit einem Klick\n\n- Updates mit einem Klick: Sora sieht auf Wunsch einmal am Tag nach, zeigt hier, was neu ist, und spielt es ein.\n- Große Karte im Flug (6): schieben, zoomen, suchen, und ein Klick macht jeden Ort zum Ziel, auch für den Autopiloten.\n- Vollautomatik (Y): Der Autopilot startet, wählt Höhe, Tempo und Kurs selbst und landet.\n- Zwölf große deutsche Flughäfen stehen in der Startliste, zwei neue Linien verbinden viele davon.\n- Landung des Tages: Flugplatz, Flugzeug, Wetter und Uhrzeit sind heute für alle gleich. Vergleich dich mit Freunden.\n- Klareres Menü: Esc zeigt im Flug zuerst „Dieser Flug“, und jede Einstellung sagt, was sie tut.\n- Rollwege, Vorfelder und Bahnen gehen auf allen Flughäfen lückenlos ineinander über.\n- Der Ladebildschirm ist ruhiger und geht weich in den Start über.\n- Die Flughilfe holt das Flugzeug aus fast jeder Lage zurück, wenn du die Tasten loslässt und genug Höhe hast.\n- Der A380 zieht beim Start nicht mehr nach rechts, der Senkrechtstarter hat wieder beide Flügel, und in Städten fehlen keine Häuser mehr.",
+  "pub_date": "2026-12-24T16:53:57.946Z",
+  "groesse": 18364874,
+  "ausgaben": [
+    {
+      "version": "0.10.0",
+      "datum": "2026-12-24",
+      "titel": "Große Karte, Vollautomatik und Updates mit einem Klick",
+      "punkte": [
+        {
+          "art": "neu",
+          "text": "Updates mit einem Klick: Sora sieht auf Wunsch einmal am Tag nach, zeigt hier, was neu ist, und spielt es ein."
+        },
+        {
+          "art": "neu",
+          "text": "Große Karte im Flug (6): schieben, zoomen, suchen, und ein Klick macht jeden Ort zum Ziel, auch für den Autopiloten."
+        },
+        {
+          "art": "neu",
+          "text": "Vollautomatik (Y): Der Autopilot startet, wählt Höhe, Tempo und Kurs selbst und landet."
+        },
+        {
+          "art": "neu",
+          "text": "Zwölf große deutsche Flughäfen stehen in der Startliste, zwei neue Linien verbinden viele davon."
+        },
+        {
+          "art": "neu",
+          "text": "Landung des Tages: Flugplatz, Flugzeug, Wetter und Uhrzeit sind heute für alle gleich. Vergleich dich mit Freunden."
+        },
+        {
+          "art": "besser",
+          "text": "Klareres Menü: Esc zeigt im Flug zuerst „Dieser Flug“, und jede Einstellung sagt, was sie tut."
+        },
+        {
+          "art": "besser",
+          "text": "Rollwege, Vorfelder und Bahnen gehen auf allen Flughäfen lückenlos ineinander über."
+        },
+        {
+          "art": "besser",
+          "text": "Der Ladebildschirm ist ruhiger und geht weich in den Start über."
+        },
+        {
+          "art": "besser",
+          "text": "Die Flughilfe holt das Flugzeug aus fast jeder Lage zurück, wenn du die Tasten loslässt und genug Höhe hast."
+        },
+        {
+          "art": "behoben",
+          "text": "Der A380 zieht beim Start nicht mehr nach rechts, der Senkrechtstarter hat wieder beide Flügel, und in Städten fehlen keine Häuser mehr."
+        }
+      ]
+    },
+    {
+      "version": "0.9.0-beta.1",
+      "datum": "2026-12-23",
+      "titel": "Die erste öffentliche Beta",
+      "punkte": [
+        {
+          "art": "neu",
+          "text": "32 Fluggeräte, vom Schulflugzeug über Hubschrauber und Airliner bis zur Mondrakete. Im Menü steht jedes in seiner Halle."
+        },
+        {
+          "art": "neu",
+          "text": "Große Flughäfen mit Gates, Vorfeldverkehr, Feuerwehr, Lotsenwagen und Pushback."
+        },
+        {
+          "art": "neu",
+          "text": "Missionen, Fluglinien, eigene Routen, Kunstflug, Landewettbewerb und Ringe."
+        },
+        {
+          "art": "neu",
+          "text": "Tower und anderer Verkehr, Karte im Flug, Autopilot von der Bahn bis zur Bahn."
+        },
+        {
+          "art": "neu",
+          "text": "Zehn Wetterlagen, Vereisung, Jahreszeiten, Felder, die nach dem Kalender wachsen."
+        }
+      ]
+    }
+  ],
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNXI5SUhVNUNzUndqLyt4VVNmQkxMQmlJUjVoVFM4QWYwV0cweDR3S0s3TC85WGdUVEs4L0FWUW1XRGFnaEE1Wjk3aCtHNUZzckFJcm43aHcvV3ZvWTE1ejNNbkdxakFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTMxMjM3CWZpbGU6U29yYV8wLjEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMApFTCtzNFFEdU55Uzcxd1NNeE1kUXBXcGZQZlRiRkp4ZmdkbkVKc1dabWx0OXB6N1E3V1pXbnFyVFd3RS9KMGRqbE5tVnJsQzFMRUdISUswcnFMUlpCUT09Cg==",
+      "url": "https://github.com/NoOne400/eigene-apps/releases/download/sora-v0.10.0/Sora_0.10.0_x64-setup.exe"
+    }
+  }
+}
